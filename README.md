@@ -41,8 +41,9 @@ It is a desktop app for Windows and macOS (Electron), and also runs in Chrome or
 
 ## Download
 
-Installers for Windows 10/11 (64-bit) and macOS 13 or later are on the
-[Releases](https://github.com/techussain/dimi-intelligent-recorder/releases) page.
+Download it from [techussain.com/dimi-intelligent-recorder](https://techussain.com/dimi-intelligent-recorder)
+or from the [Releases](https://github.com/techussain/dimi-intelligent-recorder/releases) page.
+Installers are available for Windows 10/11 (64-bit) and macOS 13 or later.
 
 Builds without a code-signing certificate show a warning the first time you open them. On
 Windows choose **More info → Run anyway**. On macOS right-click the app and choose **Open**.
